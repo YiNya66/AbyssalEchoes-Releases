@@ -1,1 +1,2 @@
 b732b7a9d37af79b46e87ac2d539fbd51eee75de7ba22a8b7d21789f354498d7  AbyssalEchoes-0.1.7-Android-arm64.apk
+af3e092424d95f46014b093ee3102d36d648eabbc9a585d988c98536de2342b9  AbyssalEchoes-0.1.7-Windows-x86_64.zip
