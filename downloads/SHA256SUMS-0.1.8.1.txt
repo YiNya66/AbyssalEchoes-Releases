@@ -1,0 +1,2 @@
+da22fb2066f799f4dc1b4aa001b0b5fa75af2264181ec58eea2cf8dc1aa0480a  AbyssalEchoes-0.1.8.1-Windows-x86_64.exe
+233119e57af3a5f17b4bac2227dd6418a323ffd770a1259503d3aa48ea4cc8c2  AbyssalEchoes-0.1.8.1-Android-arm64.apk
