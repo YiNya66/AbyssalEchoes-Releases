@@ -1,0 +1,2 @@
+420fce3f4eca2bfd6e700ea35936554cd89a429e4e5da48203169730a5abc3fd  AbyssalEchoes-0.1.8.2-Windows-x86_64.exe
+0b263454a27e265749ee43be78c719635bbd79f4eb8861f0896750063ffa855b  AbyssalEchoes-0.1.8.2-Windows-x86_64.zip
